@@ -1,0 +1,18 @@
+appId: com.restorationinbound.salespulse
+productName: RI Sales Pulse
+directories:
+  buildResources: resources
+  output: release
+files:
+  - out/**/*
+  - "!node_modules/**/*"
+asarUnpack:
+  - "**/better-sqlite3/**"
+extraResources:
+  - from: data/
+    to: data/
+    filter:
+      - "**/*"
+win:
+  target: nsis
+  icon: resources/icon.ico

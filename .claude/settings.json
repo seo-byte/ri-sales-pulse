@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/kjrpu/.claude/projects/c--Users-kjrpu-Documents-2--LI-Claude-ri-sales-pulse/memory/**)",
+      "WebFetch(domain:electron-vite.org)",
+      "WebFetch(domain:blog.mohitnagaraj.in)",
+      "Bash(npx electron-rebuild:*)",
+      "Bash(npx electron-vite:*)",
+      "Bash(node -e \"const pkg = require\\(''./node_modules/express/package.json''\\); console.log\\(''Express version:'', pkg.version\\)\")",
+      "Bash(node -e \":*)"
+    ]
+  }
+}
